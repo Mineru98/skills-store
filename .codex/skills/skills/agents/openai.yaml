@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skills"
+  short_description: "Group changed files and create focused Git commits"
+  default_prompt: "Use $skills to group the current changes by purpose and create focused Git commits."
