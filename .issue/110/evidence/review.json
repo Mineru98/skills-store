@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "issue": 110,
+  "mode": "delegate",
+  "status": "reviewed",
+  "base": "main",
+  "mergeBase": "1a9b182b8c12e9e2a18199d88685209b8ec4bd7b",
+  "reviewedSha": "86bfa2d72d75b8744d8e06e87b1b96670e40d1db",
+  "coverage": {
+    "total_files": 1,
+    "reviewed_files": 1,
+    "skipped_files": []
+  },
+  "findings": [
+    {
+      "path": ".codex/skills/skills/agents/openai.yaml",
+      "start_line": 2,
+      "end_line": 4,
+      "category": "maintainability",
+      "severity": "low",
+      "content": "YAML 문법은 유효하고 SKILL.md 의 name: skills 와 맞아 $skills 호출도 올바르다. 다만 스킬 본문과 short_description 은 여전히 커밋 그룹화 동작인데 display_name 이 Skills 이고 default_prompt 가 'Use $skills to ... create focused Git commits' 라서, 이름만 보면 커밋 스킬임을 알기 어렵다. 이슈가 개명을 요구한 것이라 동작 결함은 아니고, 설명 문구(short_description)에 커밋 스킬임이 드러나 있어 의도 전달은 된다. 필요하면 display_name 을 'Skills (Commit)' 처럼 보완하는 것을 고려할 수 있다."
+    }
+  ]
+}
