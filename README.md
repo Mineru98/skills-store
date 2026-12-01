@@ -9,14 +9,11 @@ Codex와 Claude Code에서 사용하는 스킬, 에이전트, 명령을 모아 �
 - `visual-companion`: 브라우저 기반 시각 자료와 인터랙티브 목업을 만듭니다.
 - `prototype-deploy`: 요구사항별 디자인 프로토타입을 만들고 Tailscale로 정적 배포해 링크를 전달합니다.
 - `prune-tests`: 동작을 지키지 않는 테스트를 찾아 정리합니다.
-- `install-skill`: GitHub 저장소의 스킬을 설치합니다.
-- `irasutoya-search`: 이라스토야 이미지를 검색하고 미리 봅니다.
 - `herdr`: Herdr 터미널 멀티플렉서의 pane, tab, workspace를 조회하고 제어합니다.
 - `kill-process`: 지정한 포트의 프로세스를 종료합니다.
-- `loop` / `schedule`: 프롬프트를 반복 실행하거나 예약합니다.
-- `commit`: 요청한 범위의 변경 사항을 목적별 커밋으로 나눕니다.
+- `skills`: 요청한 범위의 변경 사항을 목적별 커밋으로 나눕니다.
 
-Claude Code에는 `commands-creator`도 제공합니다. Codex와 Claude Code 공용 스킬은 각 flavor 디렉터리에 맞춰 관리합니다.
+Codex와 Claude Code 공용 스킬은 각 flavor 디렉터리에 맞춰 관리합니다.
 
 ## 저장소 구조
 
@@ -38,13 +35,14 @@ Claude Code에는 `commands-creator`도 제공합니다. Codex와 Claude Code �
 
 ## 설치와 동기화
 
-`install-skill`로 GitHub 스킬 폴더 URL에서 필요한 항목을 설치합니다.
+스킬은 폴더째 심볼릭 링크로 연결합니다. 링크를 걸면 저장소의 변경이 바로 반영됩니다.
 
-```text
-https://github.com/Mineru98/skills-store/tree/main/.claude/skills/visual-companion 스킬을 설치해 주세요.
+```bash
+ln -s "$PWD/.claude/skills/herdr" ~/.claude/skills/herdr
+ln -s "$PWD/.codex/skills/skills" ~/.codex/skills/skills
 ```
 
-설치할 때는 `SKILL.md`만 복사하지 말고 해당 스킬 폴더의 references, scripts, flavor별 메타데이터를 함께 유지하세요.
+`SKILL.md`만 복사하지 마세요. references, scripts, flavor별 메타데이터가 빠집니다. 링크는 스킬 폴더 전체를 가리켜야 합니다.
 
 ## 개발 환경
 
