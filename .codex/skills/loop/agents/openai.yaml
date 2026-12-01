@@ -1,4 +1,0 @@
-interface:
-  display_name: "Loop"
-  short_description: "Repeat a Codex prompt on a fixed interval loop"
-  default_prompt: "Use $loop to check CI status every 5 minutes and summarize failures."
