@@ -1,5 +1,5 @@
 ---
-name: commit
+name: skills
 description: 요청한 범위(경로·주제)의 변경만 목적별로 그룹화하여 커밋 생성. 범위를 지정하지 않으면 전체 변경 대상
 ---
 
