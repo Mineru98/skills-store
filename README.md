@@ -26,7 +26,6 @@ Codex, Claude Code와 Antigravity에서 사용하는 스킬, 에이전트, 명�
 ├── assets/images/
 ├── .claude/
 │   ├── agents/                 # 현재는 songcopy 에이전트
-│   ├── commands/
 │   └── skills/                 # Claude Code용 일반 스킬
 └── .codex/
     ├── agents/                 # 현재는 songcopy 에이전트

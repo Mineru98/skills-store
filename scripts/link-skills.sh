@@ -28,3 +28,11 @@ if [ -L "$old" ] && [ "$(readlink "$old")" = "$root/.codex/skills/skills" ]; the
   rm "$old"
   printf '삭제: %s\n' "$old"
 fi
+
+for name in audit commit kill-process; do
+  old="$HOME/.claude/commands/$name.md"
+  if [ -L "$old" ] && [ "$(readlink "$old")" = "$root/.claude/commands/$name.md" ]; then
+    rm "$old"
+    printf '삭제: %s\n' "$old"
+  fi
+done
